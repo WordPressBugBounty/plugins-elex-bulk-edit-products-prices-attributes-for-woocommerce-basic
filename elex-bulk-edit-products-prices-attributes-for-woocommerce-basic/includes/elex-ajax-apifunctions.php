@@ -931,18 +931,26 @@ function elex_bep_update_product_callback() {
 					$temp->save();
 					break;
 			}
+			if ( in_array( $backorder_select, array( 'notify', 'yes' ), true ) && ! $temp->get_manage_stock() && 'no' !== $stock_manage_select ) {
+				$temp->set_manage_stock( 'yes' );
+				$temp->save();
+				elex_bep_update_meta_fn( $pid, '_manage_stock', 'yes' );
+			}
 			switch ( $backorder_select ) {
 				case 'no':
 					$temp->set_backorders( 'no' );
 					$temp->save();
+					elex_bep_update_meta_fn( $pid, '_backorders', 'no' );
 					break;
 				case 'notify':
 					$temp->set_backorders( 'notify' );
 					$temp->save();
+					elex_bep_update_meta_fn( $pid, '_backorders', 'notify' );
 					break;
 				case 'yes':
 					$temp->set_backorders( 'yes' );
 					$temp->save();
+					elex_bep_update_meta_fn( $pid, '_backorders', 'yes' );
 					break;
 			}
 			switch ( $stock_status_select ) {
@@ -1026,6 +1034,9 @@ function elex_bep_update_product_callback() {
 					$temp->set_weight( $weight_val );
 					$temp->save();
 					break;
+			}
+			if ( in_array( $backorder_select, array( 'no', 'notify', 'yes' ), true ) ) {
+				elex_bep_update_meta_fn( $pid, '_backorders', $backorder_select );
 			}
 			wc_delete_product_transients( $pid );
 		}

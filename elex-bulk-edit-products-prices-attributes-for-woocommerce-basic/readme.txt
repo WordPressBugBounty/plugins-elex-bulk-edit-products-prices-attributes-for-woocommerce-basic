@@ -3,7 +3,7 @@ Contributors: elextensions
 Tags: bulk edit, bulk edit attributes, bulk edit price, woocommerce bulk edit, woocommerce
 Requires at least: 3.0.1
 Tested up to: 7.1
-Stable tag: 1.5.4
+Stable tag: 1.5.5
 Requires PHP: 6.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -21,6 +21,9 @@ You can filter the products to edit using the Filter Interface provided by the p
 For example, you can increase or decrease all prices in a category by a set percentage (%) or amount value ($) for quick sales or product price increases/decreases all in one step. You can even bulk add sale prices to products that do not currently have sale prices active. Also, you can easily change Regular Price by percentage or Flat price.
 
 This plugin is a basic version of <a rel="nofollow" href="https://elextensions.com/plugin/bulk-edit-products-prices-attributes-for-woocommerce/">ELEX WooCommerce Bulk Edit Products</a>, Prices & Attributes plugin, which has additional features that support Variable products, Schedule jobs for a bulk update operation, Update Custom meta-fields from Third-party plugins and Undo the last bulk update.
+
+= How does this Plugin Work? =
+[youtube https://www.youtube.com/watch?v=g7zi0oSgOfw]
 
 = Main Features of WooCommerce Bulk Edit Plugin =
 * Bulk Edit WooCommerce Products
@@ -68,9 +71,6 @@ This plugin is a basic version of <a rel="nofollow" href="https://elextensions.c
 For complete list of features and details, please visit <a rel="nofollow" href="https://elextensions.com/plugin/bulk-edit-products-prices-attributes-for-woocommerce/">ELEX Bulk Edit Products, Prices & Attributes for WooCommerce</a>
 </blockquote>
 
-= Premium Version walkthrough Video =
-[youtube https://youtu.be/zcxf6_LhcjY]
-
 == Screenshots ==
 1. Filter Products for Bulk editing.
 2. Preview Filtered Products.
@@ -97,6 +97,9 @@ If you are facing any issues, please create a topic at the plugin support sectio
 3. That's it! you can now configure the plugin.
 
 == Changelog ==
+
+= 1.5.5 =
+* Tested OK with WooCommerce 11.3
 
 = 1.5.4 =
 * Enhanced security and capability checks
@@ -280,6 +283,9 @@ Bug fixes
 * Initial push.
 
 == Upgrade Notice ==
+
+= 1.5.5 =
+* Tested OK with WooCommerce 11.3
 
 = 1.5.4 =
 * Enhanced security and capability checks
